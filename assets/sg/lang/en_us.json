@@ -7,6 +7,8 @@
 	"sg.game.border.shrink":"The border has begun to shrink!",
 	"sg.game.chest.restock.finish.all":"All chests have been restocked!",
 	"sg.game.chest.restock.finish.cornucopia":"Cornucopia chests have been restocked!",
+	"sg.game.chest.restock.soon.all":"All chests will be restocked in 1 minute!",
+	"sg.game.chest.restock.soon.cornucopia":"Cornucopia chests will be restocked in 1 minute!",
 	"sg.game.combat.punish":"%s tried to combat log and was punished for it!",
 	"sg.game.title.death":"You Died",
 	"sg.game.title.lose":"Game Over",
