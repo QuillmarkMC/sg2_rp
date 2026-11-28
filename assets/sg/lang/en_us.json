@@ -134,6 +134,12 @@
 	"sg.lobby.options.actions.help.loot_type": "Controls whether or not chests can spawn with crafted items.",
 	"sg.lobby.options.actions.help.max_team_size": "Maximum number of players allowed on a single team.",
 	"sg.lobby.options.actions.help.anticheat": "Detects and punishes players who are found to be cheating. Current cheats that can be detected:\n• Combat logging",
+	"sg.lobby.options.actions.trigger.border_delay": "Border Delay has been set to %s seconds!",
+	"sg.lobby.options.actions.trigger.border_shrink_time": "Border Shrink Time has been set to %s seconds!",
+	"sg.lobby.options.actions.trigger.border_starting_size": "Border Initial Size has been set to %s blocks!",
+	"sg.lobby.options.actions.trigger.chest_restock_time": "Chest Restock Time has been set to %s seconds!",
+	"sg.lobby.options.actions.trigger.grace_period": "PvP Grace Period has been set to %s seconds!",
+	"sg.lobby.options.actions.trigger.max_team_size": "Max Team Size has been set to %s!",
 	
 	"sg.lobby.credits.name.strongis13": "Strongis13",
 	"sg.lobby.credits.name.cygnusgd": "CygnusGD",
